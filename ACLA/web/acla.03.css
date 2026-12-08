@@ -1,0 +1,189 @@
+:root {
+	--base-bg-color: #000000;
+	--base-text-color: #ffffff;
+	--content-bg-color: #000000;
+	--content-text-color: #ffffff;
+	--menu-bg-color: #333333;
+	--menu-text-color: #ffffff;
+	--hover-bg-color: #66ccff;
+	--hover-text-color: #000000;
+}
+
+html, body {
+	font-family: 'Acme', sans-serif;
+	font-size: 16px;
+	font-weight: normal;
+	margin: 0px;
+	background-color: var(--base-bg-color);
+	background-repeat: no-repeat;
+   background-size: contain;
+   color: var(--base-text-color);
+   height: 100%;
+   overflow: hidden;
+}
+h4 {
+	color: #ffff00;
+}
+a {
+	text-decoration: none;
+	color: var(--hover-bg-color);
+}
+input:focus {	
+   outline: none;
+}
+
+#ACLAapp {
+	display: flex;
+	flex-direction: row;
+	width: 100%;
+	height: 100%;
+}
+
+#ACLAmenu {
+	display: flex;
+	flex-direction: column;
+	width: 120px;
+	min-width: 120px;
+	background-color: var(--menu-bg-color);
+   color: var(--menu-text-color);
+   padding: 0px;
+}
+
+#ACLAcontent {
+	display: flex;
+	flex-direction: column;
+	flex-grow: 1;
+	background-color: var(--content-bg-color);
+   color: var(--content-text-color);
+   padding: 30px;
+}
+
+.ACLAmenuItem {
+	text-align: center;
+	justify-content: center;
+	padding: 10px;
+	cursor: pointer;
+}
+
+.ACLAlastMenuItem {
+	text-align: center;
+	justify-content: bottom;
+	height: 100%;
+	position: fixed;
+   left: 0;
+   bottom: 0;
+	padding: 10px;
+	cursor: pointer;
+}
+
+.ACLAactive {
+	background-color: var(--base-bg-color);
+   color: var(--hover-bg-color);   
+}
+
+.ACLAmenuItem:hover {
+	background-color: var(--hover-bg-color);
+   color: var(--hover-text-color);   
+}
+
+.ACLAactive:hover {
+	background-color: var(--base-bg-color);
+   color: var(--hover-bg-color);   
+}
+
+.ACLAbooks {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, 300px);
+	grid-gap: 10px;
+	justify-items: center;
+   overflow: auto;
+}
+
+.ACLAbook {
+   cursor: pointer;
+	color: var(--hover-bg-color);
+}
+
+.ACLAguest {
+   cursor: pointer;
+	color: var(--hover-bg-color);
+}
+
+.ACLAstudy {
+   cursor: pointer;
+	color: var(--hover-bg-color);
+}
+
+.ACLAicon {
+	display: flex;
+	flex: none;
+	font-size: 64px;
+	cursor: pointer;
+}
+
+.ACLAwrapper {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, 150px);
+	grid-gap: 10px;
+	justify-items: center;
+	padding: 30px 0px;
+   overflow: auto;
+}
+
+.ACLAwrapperAffiliate {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, 250px);
+	grid-gap: 10px;
+	justify-items: center;
+	padding: 30px 0px;
+   overflow: auto;
+}
+
+#ACLAfooter {
+	padding: 30px 0px;
+	height: 100%;
+   overflow: auto;
+}
+
+#ACLAfooter1 {
+	padding: 30px 30px;
+   position: fixed;
+   left: 0;
+   bottom: 0;
+   background-color: #ff00ff;
+}
+
+.ACLApicture {
+	max-width: 100%;
+	max-height: 100%;
+	cursor: pointer;
+}
+
+.ACLAselector {
+	font-family: "Acme";
+	font-size: 13px;
+}
+
+.ACLAinput {
+	font-family: "Acme";
+	font-size: 13px;
+	padding: 8px;
+	text-align: right;
+	margin: 4px 2px;
+	cursor: pointer;
+	border-radius: 4px;
+	border: 1px solid #444444;
+}
+
+.ACLAbutton {
+	font-family: "Acme";
+	font-size: 13px;
+	padding: 8px;
+	text-align: center;
+	margin: 4px 4px 4px 12px;
+	cursor: pointer;
+	background-color: #dddddd;
+	background: linear-gradient(#ffffff, #888888);
+	border-radius: 4px;
+	border: 1px solid #444444;
+}
